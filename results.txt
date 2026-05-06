@@ -1,0 +1,4 @@
+Q-learning Path Length: 13
+SARSA Path Length: 17
+Q-learning Avg Reward (last 100): -53.05
+SARSA Avg Reward (last 100): -21.73
